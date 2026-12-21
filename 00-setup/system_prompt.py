@@ -16,7 +16,7 @@ def add_assistant_message(messages, text):
 def chat(messages, system=None):
     params = {
         "model": "claude-haiku-5-5",
-        "max_tokens": 200,
+        "max_tokens": 2000,
         "messages": messages,
     }
     if system:
